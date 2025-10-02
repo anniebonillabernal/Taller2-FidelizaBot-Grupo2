@@ -1,2 +1,2 @@
 # Taller2-FidelizaBot-Grupo2
-Proyecto Fideliza 
+Proyecto FidelizaBot: Fidelización de clientes a través de sistema de puntos y recompensas
